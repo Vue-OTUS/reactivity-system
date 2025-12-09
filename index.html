@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>reactivity-system</title>
+  </head>
+
+  <body>
+    <h1>Reactivity system</h1>
+    <div style="display: flex">
+      <button id="dec">Dec</button>
+      <div style="display: flex; flex-direction: column; margin: 0 2rem">
+        <span id="count">0</span>
+        <span><span id="count8">0</span><sub>8</sub></span>
+        <span><span id="count16">0</span><sub>16</sub></span>
+      </div>
+      <button id="inc">Inc</button>
+    </div>
+    <div style="position: absolute; top: 1rem; right: 1rem">
+      <span id="clicks">0</span>
+      clicks
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
